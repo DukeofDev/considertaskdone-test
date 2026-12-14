@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.considertaskdone.app",
+      "sha256_cert_fingerprints": ["2C:C7:D1:E2:64:39:7D:DB:27:E1:38:7F:E5:42:E8:58:F4:D5:53:2D:76:5D:77:CE:9A:FF:C0:0C:A0:5D:7C:90", "6F:0F:FD:8B:C9:36:30:6E:80:B8:06:F2:A2:81:9E:CD:71:4D:EE:07:4A:D8:05:85:CA:4E:28:EF:AA:B2:63:D3"]
+    }
+  }
+]

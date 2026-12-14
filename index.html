@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self' https://accounts.google.com https://apis.google.com https://www.gstatic.com; object-src 'none'; base-uri 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#141518">
+  <title>ConsiderTaskDone</title>
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img class="logo" src="icons/icon-192.png" alt="" width="32" height="32">
+    <span id="boardname">ConsiderTaskDone</span>
+    <span class="right">
+      <button type="button" id="refresh" aria-label="Actualiser" hidden></button>
+      <button type="button" id="settings" aria-label="Réglages" hidden></button>
+    </span>
+  </header>
+  <main id="main"></main>
+  <button type="button" id="add" aria-label="Ajouter une tâche" hidden></button>
+  <nav id="tabs" hidden>
+    <button type="button" data-tab="home">Accueil</button>
+    <button type="button" data-tab="all">Toutes</button>
+    <button type="button" data-tab="search">Recherche</button>
+  </nav>
+  <dialog id="dialog"></dialog>
+  <dialog id="people"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
